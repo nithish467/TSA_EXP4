@@ -300,4 +300,5 @@ Autocorrelation
 
 
 RESULT:
+
 Thus, the Python program to fit ARMA(1,1) and ARMA(2,2) models using the Tesla Vehicle Sales Performance dataset was successfully implemented in Google Colab. The time series, autocorrelation, and partial autocorrelation plots were generated successfully.
