@@ -1,10 +1,14 @@
 # Ex.No:04   FIT ARMA MODEL FOR TIME SERIES
-# Date: 
+# Date: 35/11/2026
 
 
 
 ### AIM:
 To implement ARMA model in python.
+
+### DATASET:
+Tesla Vehicle Sales Performance
+
 ### ALGORITHM:
 1. Import necessary libraries.
 2. Set up matplotlib settings for figure size.
